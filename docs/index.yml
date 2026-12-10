@@ -1,0 +1,8 @@
+- id: imageFilenameMapper
+  name: Image Filename Mapper
+  metadata:
+    description: "Match a regular expression against image filenames and map the captured text (optionally post-processed by a second regex) to image metadata fields or custom fields, with preview."
+  version: 0.1.0
+  date: 2026-12-10 02:10:24
+  path: imageFilenameMapper.zip
+  sha256: c72c8e784634f4af60ac3177128c4f97bbf791f1b42086b821e02dd2ab19f6e0
