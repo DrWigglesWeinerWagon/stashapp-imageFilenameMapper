@@ -1,14 +1,19 @@
 /*
  * Image Filename Mapper
- * Version: 0.1.0
+ * Version: 0.1.1
  *
  * Changelog
+ *   0.1.1  Guard against the script being run twice (Stash can re-run plugin scripts).
  *   0.1.0  Initial version (based on Gallery Filename Mapper 0.1.0, adapted for images).
  */
 (function () {
   "use strict";
 
-  const VERSION = "0.1.0";
+  // Stash can re-run plugin scripts while it polls tasks; running twice would stack page observers.
+  if (window.__imageFilenameMapperLoaded) return;
+  window.__imageFilenameMapperLoaded = true;
+
+  const VERSION = "0.1.1";
   const BTN_ID = "ifm-open-button";
   const STORE_KEY = "imageFilenameMapper.state.v1";
   const HISTORY_KEY = "imageFilenameMapper.history.v1";

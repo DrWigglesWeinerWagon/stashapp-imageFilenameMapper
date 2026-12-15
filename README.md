@@ -4,7 +4,7 @@ A [Stash](https://github.com/stashapp/stash) UI plugin that matches a regular ex
 
 This is the image counterpart of [Scene Filename Mapper](https://github.com/DrWigglesWeinerWagon/stashapp-FilenameMapper) and Gallery Filename Mapper, and works the same way.
 
-Version: **0.1.0**
+Version: **0.1.1**
 
 ## Features
 
@@ -149,7 +149,8 @@ More examples, including date-in-name, numbered-series and camera-style names, a
 ## Changelog
 
 - **0.1.0**: Initial version, based on Gallery Filename Mapper 0.1.0 and adapted for images.
+- **0.1.1**: Guard against the script being run twice.
 
 ## License
 
-Add the license of your choice here (for example MIT).
+MIT
