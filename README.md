@@ -148,9 +148,9 @@ More examples, including date-in-name, numbered-series and camera-style names, a
 
 ## Changelog
 
-- **0.1.0**: Initial version, based on Gallery Filename Mapper 0.1.0 and adapted for images.
 - **0.1.1**: Guard against the script being run twice.
+- **0.1.0**: Initial version, based on Gallery Filename Mapper 0.1.0 and adapted for images.
 
 ## License
 
-MIT
+Released under the MIT License.
